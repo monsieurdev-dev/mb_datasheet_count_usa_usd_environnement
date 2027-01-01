@@ -1,5 +1,45 @@
 {
   app: "my-buyer",
   version: "0.1v",
-  dt: []
+  dt: [
+    {
+  "id": "lookr",
+  "type": "apk",
+  "name": "Lookr",
+  "category_en": "App",
+  "category_fr": "Application",
+  "description_en": "Android app to stream and download movies and anime.",
+  "description_fr": "Application Android pour visionner et télécharger des films et des animés.",
+  "price": 0,
+  "free": true,
+  "currency": "CDF",
+  "size_mb": 35,
+  "version": "1.0.0",
+  "compatibility": "Android 8.0+",
+  "featured": true,
+  "icon": "https://example.com",
+  "screenshots": [],
+  "link": "https://example.com",
+  "updated_at": "2027-01-01T11:27:00Z",
+  "specs": {
+    "package_name": "com.lookr.app",
+    "version_code": 1,
+    "min_android": "8.0",
+    "target_android": "14",
+    "architecture": ["arm64-v8a", "armeabi-v7a"],
+    "permissions": [
+      "INTERNET",
+      "ACCESS_NETWORK_STATE",
+      "POST_NOTIFICATIONS",
+      "FOREGROUND_SERVICE"
+    ],
+    "sha256": "remplacer-par-le-sha256-reel-du-fichier-apk"
+  },
+  "rating": 0,
+  "review_count": 0,
+  "rating_distribution":,
+  "reviews": []
+}
+
+  ]
 }
