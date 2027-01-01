@@ -17,11 +17,11 @@
 			"version": "1.0.0",
 			"compatibility": "Android 8.0+",
 			"featured": true,
-			"icon": "https://drive.usercontent.google.com/download?id=10PWzTeYKZ8nx5UA-0mKoOOcDhKGCYoBj&export=download&confirm=t",
+			"icon": "https://github.com/monsieurdev-dev/mb_datasheet_count_usa_usd_environnement/releases/download/lookr/Capture.PNG",
 			"screenshots": [
 
 			],
-			"link": "https://drive.usercontent.google.com/download?id=18-E06nVcNf3VNzNQ--eKpL3lBFyZ1X4L&export=download&confirm=t",
+			"link": "https://github.com/monsieurdev-dev/mb_datasheet_count_usa_usd_environnement/releases/download/lookr/Lookr.apk",
 			"updated_at": "2027-01-01T11:27:00Z",
 			"specs": {
 				"package_name": "com.lookr.app",
@@ -38,7 +38,7 @@
 					"POST_NOTIFICATIONS",
 					"FOREGROUND_SERVICE"
 				],
-				"sha256": "sha256-56566ze67z6e54ez8e6e6ze7"
+				"sha256": "sha256:c534adb415d3dd7a605132b13dc7443b775a699e3a9f5d91f6caad8751822298"
 			},
 			"rating": 0,
 			"review_count": 0,
