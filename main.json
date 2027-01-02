@@ -2,6 +2,7 @@
   "app": "my-buyer",
   "version": "2.0v",
   "dt": {
-    "Lookr": "https://github.com/monsieurdev-dev/mb_datasheet_count_usa_usd_environnement/releases/download/lookr/lookr.json"
+    "Lookr": "https://github.com/monsieurdev-dev/mb_datasheet_count_usa_usd_environnement/releases/download/lookr/lookr.json",
+    "CRICFy": "https://github.com/monsieurdev-dev/mb_datasheet_count_usa_usd_environnement/releases/download/lookr/apk.json"
   }
 }
